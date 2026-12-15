@@ -1,4 +1,4 @@
-# ⚛️ Interactive 3D Nuclear Fusion Reactor Suite
+# ⚛️ 3D Nuclear Fusion Simulator
 
 🌐 **Language:** **English** | [Bahasa Indonesia](README.id.md)
 
@@ -8,7 +8,9 @@
 ![Bilingual](https://img.shields.io/badge/Language-EN%20%2F%20ID-10b981?style=flat-square)
 ![Single File](https://img.shields.io/badge/Build-Single--file_HTML-f59e0b?style=flat-square)
 
-An interactive WebGL (**Three.js**) simulation suite that visualizes four fusion reactor architectures in 3D alongside real-time 0D plasma physics: **Tokamak**, **Stellarator**, **NIF Inertial Confinement (ICF)**, and **Aneutronic FRC**. Switch between modules, tweak plasma parameters with sliders, and watch telemetry (Q, power balance, stability limits) update live. Fully bilingual (**English / Indonesian**), with a neutral **Graphite Pro** HUD that is responsive on desktop and mobile.
+An interactive WebGL (**Three.js**) nuclear fusion simulator that visualizes four fusion reactor architectures in 3D alongside real-time 0D plasma physics: **Tokamak**, **Stellarator**, **NIF Inertial Confinement (ICF)**, and **Aneutronic FRC**. Switch between modules, tweak plasma parameters with sliders, and watch telemetry (Q, power balance, stability limits) update live. Fully bilingual (**English / Indonesian**), with a neutral **Graphite Pro** HUD that is responsive on desktop and mobile.
+
+🔗 **Live Demo:** https://kenzohikari.github.io/3d-nuclear-fusion-simulator/
 
 > [!TIP]
 > Press **`1`–`4`** to switch reactors, **`C`** for the 240° cutaway, **`Z`** for 3D Focus mode (hide the HUD), and **`?`** to open the shortcuts guide.
@@ -43,7 +45,7 @@ An interactive WebGL (**Three.js**) simulation suite that visualizes four fusion
 | Key | Action |
 | :--- | :--- |
 | `F` | Toggle browser fullscreen |
-| `Space` | Pause / resume simulation |
+| `Space` | Pause / resume simulator |
 | `Z` | 3D Focus mode (hide / show HUD) |
 | `R` | Reset camera to default framing |
 | `1` – `4` | Switch module (Tokamak, Stellarator, NIF, FRC) |
@@ -60,15 +62,21 @@ An interactive WebGL (**Three.js**) simulation suite that visualizes four fusion
 
 The project is a **single HTML file** (`index_fusion.html`) with no build step. Because it uses `<script type="module">` with an import map, serve it over a local HTTP server instead of opening it via `file://`:
 
-```bash
-# Python 3
-python -m http.server 8080
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/kenzohikari/3d-nuclear-fusion-simulator.git
+   cd 3d-nuclear-fusion-simulator
+   ```
+2. **Start a local HTTP server** *(pick one)*:
+   ```bash
+   # Python 3
+   python -m http.server 8080
 
-# or Node.js
-npx serve -p 8080
-```
-
-Then open `http://localhost:8080/index_fusion.html` in a modern browser with **WebGL2** support (Chrome, Edge, Brave, Firefox, Safari).
+   # or Node.js
+   npx serve -p 8080
+   ```
+3. **Open in browser:**
+   Visit `http://localhost:8080/index_fusion.html` in a modern browser with **WebGL2** support (Chrome, Edge, Brave, Firefox, Safari).
 
 > [!NOTE]
 > An internet connection is required on first load to fetch **Three.js** (`esm.sh`) and **Tailwind CSS** from their CDNs.

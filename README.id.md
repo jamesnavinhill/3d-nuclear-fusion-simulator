@@ -1,4 +1,4 @@
-# ⚛️ Suite Simulasi 3D Interaktif Reaktor Fusi Nuklir
+# ⚛️ Simulator 3D Fusi Nuklir
 
 🌐 **Bahasa:** [English](README.md) | **Bahasa Indonesia**
 
@@ -8,7 +8,9 @@
 ![Bilingual](https://img.shields.io/badge/Bahasa-ID%20%2F%20EN-10b981?style=flat-square)
 ![Single File](https://img.shields.io/badge/Build-Single--file_HTML-f59e0b?style=flat-square)
 
-Suite simulasi WebGL (**Three.js**) interaktif yang memvisualisasikan empat arsitektur reaktor fusi dalam 3D beserta fisika plasma 0D real-time: **Tokamak**, **Stellarator**, **NIF Inertial Confinement (ICF)**, dan **FRC Aneutronik**. Pindah antar modul, ubah parameter plasma lewat slider, dan lihat telemetri (Q, neraca daya, batas stabilitas) berubah langsung. Dwibahasa penuh (**Indonesia / Inggris**), dengan HUD netral **Graphite Pro** yang responsif di desktop dan mobile.
+Simulator WebGL (**Three.js**) interaktif yang memvisualisasikan empat arsitektur reaktor fusi dalam 3D beserta fisika plasma 0D real-time: **Tokamak**, **Stellarator**, **NIF Inertial Confinement (ICF)**, dan **FRC Aneutronik**. Pindah antar modul, ubah parameter plasma lewat slider, dan lihat telemetri (Q, neraca daya, batas stabilitas) berubah langsung. Dwibahasa penuh (**Indonesia / Inggris**), dengan HUD netral **Graphite Pro** yang responsif di desktop dan mobile.
+
+🔗 **Demo Langsung:** https://kenzohikari.github.io/3d-nuclear-fusion-simulator/
 
 > [!TIP]
 > Tekan **`1`–`4`** untuk berpindah reaktor, **`C`** untuk potongan cutaway 240°, **`Z`** untuk mode Fokus 3D (sembunyikan HUD), dan **`?`** untuk membuka panduan pintasan.
@@ -43,7 +45,7 @@ Suite simulasi WebGL (**Three.js**) interaktif yang memvisualisasikan empat arsi
 | Tombol | Aksi |
 | :--- | :--- |
 | `F` | Toggle layar penuh browser |
-| `Space` | Jeda / lanjut simulasi |
+| `Space` | Jeda / lanjut simulator |
 | `Z` | Mode Fokus 3D (sembunyikan / tampilkan HUD) |
 | `R` | Reset kamera ke sudut default |
 | `1` – `4` | Pindah modul (Tokamak, Stellarator, NIF, FRC) |
@@ -60,15 +62,21 @@ Suite simulasi WebGL (**Three.js**) interaktif yang memvisualisasikan empat arsi
 
 Proyek ini adalah **satu file HTML** (`index_fusion.html`) tanpa langkah build. Karena memakai `<script type="module">` dengan import map, jalankan lewat server HTTP lokal, bukan dibuka langsung via `file://`:
 
-```bash
-# Python 3
-python -m http.server 8080
+1. **Clone repositori:**
+   ```bash
+   git clone https://github.com/kenzohikari/3d-nuclear-fusion-simulator.git
+   cd 3d-nuclear-fusion-simulator
+   ```
+2. **Jalankan server HTTP lokal** *(pilih salah satu)*:
+   ```bash
+   # Python 3
+   python -m http.server 8080
 
-# atau Node.js
-npx serve -p 8080
-```
-
-Lalu buka `http://localhost:8080/index_fusion.html` di browser modern yang mendukung **WebGL2** (Chrome, Edge, Brave, Firefox, Safari).
+   # atau Node.js
+   npx serve -p 8080
+   ```
+3. **Buka di browser:**
+   Kunjungi `http://localhost:8080/index_fusion.html` di browser modern yang mendukung **WebGL2** (Chrome, Edge, Brave, Firefox, Safari).
 
 > [!NOTE]
 > Koneksi internet dibutuhkan saat pertama kali memuat untuk mengambil **Three.js** (`esm.sh`) dan **Tailwind CSS** dari CDN.
