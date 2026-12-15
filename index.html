@@ -36,10 +36,10 @@
       theme: {
         extend: {
           colors: {
-            azure: {
-              DEFAULT: '#0A84FF',
-              light: '#007FFF',
-              glow: '#38BDF8'
+            obsidian: {
+              DEFAULT: '#09090b',
+              soft: '#18181b',
+              ring: '#3f3f46'
             }
           },
           fontFamily: {
@@ -53,7 +53,7 @@
   <!-- ===== BAGIAN: STYLE CSS ===== -->
   <style>
     :root {
-      --azure: #0A84FF;
+      --obsidian: #09090b;
       --spring-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
       --spring-snappy: cubic-bezier(0.22, 1.28, 0.36, 1);
       --safe-top: env(safe-area-inset-top, 0px);
@@ -227,8 +227,8 @@
       }
     }
 
-    /* Custom Azure Blue Range Sliders */
-    input[type="range"].azure-slider {
+    /* Custom Obsidian Black Range Sliders */
+    input[type="range"].obsidian-slider {
       -webkit-appearance: none;
       appearance: none;
       width: 100%;
@@ -239,34 +239,34 @@
       cursor: pointer;
     }
 
-    input[type="range"].azure-slider::-webkit-slider-thumb {
+    input[type="range"].obsidian-slider::-webkit-slider-thumb {
       -webkit-appearance: none;
       appearance: none;
       width: 20px;
       height: 20px;
       border-radius: 50%;
-      background: #FFFFFF;
-      border: 3px solid #0A84FF;
-      box-shadow: 0 2px 8px rgba(10, 132, 255, 0.55);
+      background: #09090b;
+      border: 2px solid #d4d4d8;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
       transition: transform 0.34s var(--spring-bounce), box-shadow 0.2s ease;
     }
 
-    input[type="range"].azure-slider::-webkit-slider-thumb:hover {
+    input[type="range"].obsidian-slider::-webkit-slider-thumb:hover {
       transform: scale(1.1);
     }
 
-    input[type="range"].azure-slider::-webkit-slider-thumb:active {
+    input[type="range"].obsidian-slider::-webkit-slider-thumb:active {
       transform: scale(1.22);
-      box-shadow: 0 3px 14px rgba(10, 132, 255, 0.75);
+      box-shadow: 0 3px 14px rgba(0, 0, 0, 0.95);
     }
 
-    input[type="range"].azure-slider::-moz-range-thumb {
+    input[type="range"].obsidian-slider::-moz-range-thumb {
       width: 20px;
       height: 20px;
       border-radius: 50%;
-      background: #FFFFFF;
-      border: 3px solid #0A84FF;
-      box-shadow: 0 2px 8px rgba(10, 132, 255, 0.55);
+      background: #09090b;
+      border: 2px solid #d4d4d8;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
     }
 
     /* Thin Scrollbars */
@@ -355,7 +355,7 @@
         <span id="label-visual-mode">Warna Semu</span>
       </button>
       <button id="btn-ssaa" class="ios-press touch-target px-2.5 py-1.5 rounded-full text-xs font-mono font-medium text-zinc-300 hover:bg-white/10 shrink-0">
-        SSAA 4x
+        SSAA 2x
       </button>
       <button id="btn-lang" class="ios-press touch-target px-2.5 py-1.5 rounded-full text-xs font-mono font-semibold text-zinc-200 hover:bg-white/10 shrink-0" title="L">
         ID
@@ -398,7 +398,7 @@
       <button id="btn-reset-preset" class="ios-press flex-1 touch-target px-3 py-2 rounded-full text-xs font-medium bg-white/10 hover:bg-white/15 text-slate-200">
         Reset
       </button>
-      <button id="btn-save-db" class="ios-press flex-1 touch-target px-3 py-2 rounded-full text-xs font-semibold bg-[#0A84FF] hover:bg-sky-500 text-white shadow-[0_2px_10px_rgba(10,132,255,0.4)]">
+      <button id="btn-save-db" class="ios-press flex-1 touch-target px-3 py-2 rounded-full text-xs font-semibold bg-[#09090b] hover:bg-[#18181b] text-zinc-100 border border-white/25 shadow-[0_2px_10px_rgba(0,0,0,0.65)]">
         Simpan State
       </button>
     </div>
@@ -469,7 +469,7 @@
         <div id="mobile-sliders-mount" class="space-y-3"></div>
         <div class="flex gap-2 pt-1">
           <button id="btn-mob-reset" class="ios-press flex-1 touch-target rounded-full text-xs font-medium bg-white/10 text-white">Reset</button>
-          <button id="btn-mob-save" class="ios-press flex-1 touch-target rounded-full text-xs font-semibold bg-[#0A84FF] text-white">Simpan State</button>
+          <button id="btn-mob-save" class="ios-press flex-1 touch-target rounded-full text-xs font-semibold bg-[#09090b] hover:bg-[#18181b] text-zinc-100 border border-white/25">Simpan State</button>
         </div>
       </div>
 
@@ -1649,9 +1649,9 @@
       },
       HELIAS_5B: {
         name: 'HELIAS 5-B (Konsep D-T)',
-        R0: 22.0, a: 1.80, B_0: 5.50, n_20: 1.68, T_keV: 9.30,
+        R0: 22.0, a: 1.80, B_0: 5.50, n_20: 1.28, T_keV: 11.40,
         P_ext_MW: 15.0, iota_23: 0.88, eps_eff: 0.006, fuel: 'DT',
-        Z_eff: 1.50, Z_imp: 5.0, f_ren: 1.44, wallReflectivity: 0.80,
+        Z_eff: 1.50, Z_imp: 5.0, f_ren: 1.75, wallReflectivity: 0.80,
         limits: { B: [2.5, 7.5, 0.1], n: [0.4, 4.5, 0.05], T: [0.5, 25.0, 0.1], P: [0.0, 60.0, 1.0], iota: [0.72, 1.02, 0.01], eps: [0.003, 0.08, 0.002] },
         camera: { distance: 74.0, elevation: 29.0 }
       }
@@ -3717,14 +3717,19 @@
     const isTouchDevice = (navigator.maxTouchPoints > 0)
       || window.matchMedia('(pointer: coarse)').matches
       || /Android|iPhone|iPad|iPod/i.test(ua);
-    const isMobileDevice = /Android|iPhone|iPad|iPod/i.test(ua)
-      || (!window.matchMedia('(pointer: fine)').matches && isTouchDevice);
-    let isTrueDesktop = !isFirefox && !isMobileDevice && window.innerWidth >= 900;
+    const isMobileUA = /Android|iPhone|iPad|iPod/i.test(ua);
+    const isTouchOnly = !window.matchMedia('(pointer: fine)').matches && isTouchDevice;
+    let isMobileDesktopSite = !isFirefox && !isMobileUA && isTouchOnly;
+    let isMobileChromium = !isFirefox && isMobileUA;
+    let isTrueDesktop = !isFirefox && !isMobileUA && !isTouchOnly && window.innerWidth >= 900;
 
     function syncViewportClasses() {
       const hasFinePointer = window.matchMedia('(pointer: fine)').matches;
-      const compact = (!hasFinePointer && isTouchDevice) || window.innerWidth < 1024;
-      isTrueDesktop = !isFirefox && !isMobileDevice && window.innerWidth >= 900;
+      const touchOnlyNow = !hasFinePointer && isTouchDevice;
+      const compact = touchOnlyNow || window.innerWidth < 1024;
+      isMobileDesktopSite = !isFirefox && !isMobileUA && touchOnlyNow;
+      isMobileChromium = !isFirefox && isMobileUA;
+      isTrueDesktop = !isFirefox && !isMobileUA && !touchOnlyNow && window.innerWidth >= 900;
       document.body.classList.toggle('is-compact', compact);
     }
     syncViewportClasses();
@@ -4743,13 +4748,20 @@
       }
     }
 
-    // Adaptive Anti-Aliasing Post-Processing Composer (MSAA + Post-OutputPass SMAA / SSAA 4x)
+    // Adaptive Anti-Aliasing Post-Processing Composer (MSAA 4x+SMAA / MSAA 2x / SMAA / SSAA 2x)
     let composer, renderPass, ssaaPass, bloomPass, smaaPass, outputPass, renderTarget;
     const maxHwSamples = renderer.capabilities.maxSamples || 4;
 
     function getActiveSamples() {
-      if (appState.ssaa2x || isFirefox) return 0;
-      return isTrueDesktop ? Math.min(maxHwSamples, 8) : Math.min(maxHwSamples, 2);
+      if (appState.ssaa2x || isFirefox || isMobileDesktopSite) return 0;
+      if (isMobileChromium) return Math.min(maxHwSamples, 2);
+      return isTrueDesktop ? Math.min(maxHwSamples, 4) : 0;
+    }
+
+    function shouldUseSMAA(samples) {
+      if (appState.ssaa2x) return false;
+      if (isFirefox || isMobileDesktopSite || samples === 0) return true;
+      return isTrueDesktop; // MSAA 4x + post-OutputPass SMAA for crisp thin edges
     }
 
     function updateAABadge() {
@@ -4762,12 +4774,15 @@
       }
       if (brandDot) brandDot.className = 'w-2 h-2 rounded-full bg-zinc-200 shrink-0';
       const samples = getActiveSamples();
+      const useSmaa = shouldUseSMAA(samples);
       if (appState.ssaa2x) {
-        badge.textContent = 'WebGL2 • SSAA 4x';
-      } else if (isFirefox || samples === 0) {
+        badge.textContent = 'WebGL2 • SSAA 2x';
+      } else if (samples === 0) {
         badge.textContent = 'WebGL2 • SMAA';
-      } else {
+      } else if (useSmaa) {
         badge.textContent = `WebGL2 • MSAA ${samples}x + SMAA`;
+      } else {
+        badge.textContent = `WebGL2 • MSAA ${samples}x`;
       }
     }
 
@@ -4795,7 +4810,7 @@
 
       renderPass = new RenderPass(scene, camera);
       ssaaPass = new SSAARenderPass(scene, camera);
-      ssaaPass.sampleLevel = 2; // 4x rotated-grid supersampling
+      ssaaPass.sampleLevel = 1; // 2x rotated-grid supersampling
       ssaaPass.unbiased = true;
       ssaaPass.clearColor = appState.roomMode === 'clean' ? 0xd8e1ec : 0x040711;
       ssaaPass.clearAlpha = 1.0;
@@ -4806,8 +4821,8 @@
 
       renderPass.enabled = !appState.ssaa2x;
       ssaaPass.enabled = appState.ssaa2x;
-      // Place SMAA after OutputPass (sRGB space) for MSAA+SMAA crispness on thin rings & grids
-      smaaPass.enabled = !appState.ssaa2x;
+      // Place SMAA after OutputPass (sRGB space) for MSAA 4x+SMAA crispness on thin rings & grids
+      smaaPass.enabled = shouldUseSMAA(samples);
 
       composer.addPass(renderPass);
       composer.addPass(ssaaPass);
@@ -5202,7 +5217,7 @@
             <label class="flex items-center gap-2 cursor-pointer">
               <span class="text-[11px] text-slate-300">${t('rk4Loop')}</span>
               <input type="checkbox" class="rk4-toggle-chk sr-only peer" ${mod.rk4Enabled ? 'checked' : ''} />
-              <div class="w-9 h-5 bg-white/15 rounded-full peer peer-checked:bg-[#0A84FF] relative transition-colors after:content-[''] after:absolute after:top-0.5 after:left-0.5 after:bg-white after:w-4 after:h-4 after:rounded-full after:transition-transform after:duration-300 after:ease-[cubic-bezier(0.34,1.56,0.64,1)] peer-checked:after:translate-x-4"></div>
+              <div class="w-9 h-5 bg-white/15 rounded-full ring-1 ring-inset ring-white/15 peer peer-checked:bg-[#09090b] peer-checked:ring-white/40 relative transition-colors after:content-[''] after:absolute after:top-0.5 after:left-0.5 after:bg-white after:w-4 after:h-4 after:rounded-full after:transition-transform after:duration-300 after:ease-[cubic-bezier(0.34,1.56,0.64,1)] peer-checked:after:translate-x-4"></div>
             </label>
           `;
         }
@@ -5300,7 +5315,7 @@
               <span class="text-slate-200">${def.label}</span>
               <span id="${prefix}-val-${def.key}" class="font-mono font-semibold text-white">${val.toFixed(def.dec)} ${def.unit}</span>
             </div>
-            <input id="${prefix}-inp-${def.key}" type="range" class="azure-slider" min="${min}" max="${max}" step="${step}" value="${val}" />
+            <input id="${prefix}-inp-${def.key}" type="range" class="obsidian-slider" min="${min}" max="${max}" step="${step}" value="${val}" />
           `;
           mount.appendChild(row);
 
@@ -5374,8 +5389,8 @@
             ${mod.isPlaying ? '❚❚' : '▶'}
           </button>
           <div class="flex items-center gap-1.5 px-0.5 shrink-0">
-            <span class="text-[11px] font-mono text-sky-300 w-13 whitespace-nowrap" id="desk-nif-time">${mod.timeNs.toFixed(2)} ns</span>
-            <input id="desk-nif-scrub" type="range" class="azure-slider" style="width: 68px;" min="0" max="12" step="0.02" value="${mod.timeNs}" />
+            <span class="text-[11px] font-mono text-zinc-200 w-13 whitespace-nowrap" id="desk-nif-time">${mod.timeNs.toFixed(2)} ns</span>
+            <input id="desk-nif-scrub" type="range" class="obsidian-slider" style="width: 68px;" min="0" max="12" step="0.02" value="${mod.timeNs}" />
           </div>
           <div id="desk-nif-scale-seg" class="ios-seg flex items-center gap-0.5 p-1 rounded-full bg-white/[0.06] border border-white/12 shrink-0">
             ${buildScaleBtns(false)}
@@ -5400,8 +5415,8 @@
             <button class="nif-play-dock ios-press touch-target px-3.5 rounded-full text-xs font-semibold ${
               mod.isPlaying ? 'ios-frosted-active' : 'bg-white/[0.08] border border-white/10 text-slate-200'
             }">${mod.isPlaying ? '❚❚' : '▶'}</button>
-            <input id="mob-nif-scrub" type="range" class="azure-slider flex-1" min="0" max="12" step="0.02" value="${mod.timeNs}" />
-            <span class="text-xs font-mono text-sky-300 w-14 text-right" id="mob-nif-time">${mod.timeNs.toFixed(2)} ns</span>
+            <input id="mob-nif-scrub" type="range" class="obsidian-slider flex-1" min="0" max="12" step="0.02" value="${mod.timeNs}" />
+            <span class="text-xs font-mono text-zinc-200 w-14 text-right" id="mob-nif-time">${mod.timeNs.toFixed(2)} ns</span>
           </div>
           <div id="mob-nif-scale-seg" class="ios-seg grid grid-cols-3 gap-1 p-1 rounded-full bg-white/[0.06] border border-white/12">
             ${buildScaleBtns(true)}
@@ -5496,8 +5511,8 @@
             mod.isPlaying ? 'ios-frosted-active' : 'bg-white/[0.08] border border-white/10 text-slate-200 hover:bg-white/[0.14]'
           }">${mod.isPlaying ? '❚❚' : '▶'}</button>
           <div class="flex items-center gap-1.5 px-0.5 shrink-0">
-            <span class="text-[11px] font-mono text-sky-300 w-9 whitespace-nowrap" id="desk-frc-phase">${(mod.pulsePhase * 100).toFixed(0)}%</span>
-            <input id="desk-frc-scrub" type="range" class="azure-slider" style="width: 64px;" min="0" max="1" step="0.01" value="${mod.pulsePhase}" />
+            <span class="text-[11px] font-mono text-zinc-200 w-9 whitespace-nowrap" id="desk-frc-phase">${(mod.pulsePhase * 100).toFixed(0)}%</span>
+            <input id="desk-frc-scrub" type="range" class="obsidian-slider" style="width: 64px;" min="0" max="1" step="0.01" value="${mod.pulsePhase}" />
           </div>
         ` : '';
         const mobPulseHtml = isD3He ? `
@@ -5505,8 +5520,8 @@
             <button class="frc-play-dock ios-press touch-target px-3.5 rounded-full text-xs font-semibold ${
               mod.isPlaying ? 'ios-frosted-active' : 'bg-white/[0.08] border border-white/10 text-slate-200'
             }">${mod.isPlaying ? '❚❚' : '▶'}</button>
-            <input id="mob-frc-scrub" type="range" class="azure-slider flex-1" min="0" max="1" step="0.01" value="${mod.pulsePhase}" />
-            <span class="text-xs font-mono text-sky-300 w-10 text-right" id="mob-frc-phase">${(mod.pulsePhase * 100).toFixed(0)}%</span>
+            <input id="mob-frc-scrub" type="range" class="obsidian-slider flex-1" min="0" max="1" step="0.01" value="${mod.pulsePhase}" />
+            <span class="text-xs font-mono text-zinc-200 w-10 text-right" id="mob-frc-phase">${(mod.pulsePhase * 100).toFixed(0)}%</span>
           </div>
         ` : '';
         const btnsHtml = toggles.map((tg) => `
