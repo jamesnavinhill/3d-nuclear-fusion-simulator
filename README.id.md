@@ -8,6 +8,18 @@
 ![Bilingual](https://img.shields.io/badge/Bahasa-ID%20%2F%20EN-10b981?style=flat-square)
 ![Single File](https://img.shields.io/badge/Build-Single--file_HTML-f59e0b?style=flat-square)
 
+![Tokamak](assets/tokamak.png)
+*Tokamak (`ITER`, `SPARC`, `JET`, `ST-E1`) — Torus berbentuk-D, garis medan & potongan cutaway 240°*
+
+![Stellarator](assets/stellarator.png)
+*Stellarator (`W7-X`, `HELIAS 5-B`) — Plasma 5-periode & 50 kumparan non-planar*
+
+![NIF ICF](assets/nif_icf.png)
+*NIF Laser ICF (`N221204`, `Hybrid-E`, `IFE DPSSL`) — Hohlraum, kapsul & kaskade energi 5 tahap*
+
+![FRC Aneutronic](assets/aneutronic.png)
+*FRC Aneutronic (`D-³He`, `p-¹¹B`) — Penggabungan dua plasmoid, injektor NBI & konversi energi langsung*
+
 Simulator WebGL (**Three.js**) interaktif yang memvisualisasikan empat arsitektur reaktor fusi dalam 3D beserta fisika plasma 0D real-time: **Tokamak**, **Stellarator**, **NIF Inertial Confinement (ICF)**, dan **FRC Aneutronik**. Pindah antar modul, ubah parameter plasma lewat slider, dan lihat telemetri (Q, neraca daya, batas stabilitas) berubah langsung. Dwibahasa penuh (**Indonesia / Inggris**), dengan HUD netral **Graphite Pro** yang responsif di desktop dan mobile.
 
 🔗 **Demo Langsung:** https://kenzohikari.github.io/3d-nuclear-fusion-simulator/

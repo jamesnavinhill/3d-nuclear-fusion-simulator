@@ -8,6 +8,18 @@
 ![Bilingual](https://img.shields.io/badge/Language-EN%20%2F%20ID-10b981?style=flat-square)
 ![Single File](https://img.shields.io/badge/Build-Single--file_HTML-f59e0b?style=flat-square)
 
+![Tokamak](assets/tokamak.png)
+*Tokamak (`ITER`, `SPARC`, `JET`, `ST-E1`) — 3D D-shaped torus, field lines & 240° cutaway*
+
+![Stellarator](assets/stellarator.png)
+*Stellarator (`W7-X`, `HELIAS 5-B`) — 5-period plasma & 50 non-planar coils*
+
+![NIF ICF](assets/nif_icf.png)
+*NIF Laser ICF (`N221204`, `Hybrid-E`, `IFE DPSSL`) — Hohlraum, capsule & 5-stage energy cascade*
+
+![FRC Aneutronic](assets/aneutronic.png)
+*FRC Aneutronic (`D-³He`, `p-¹¹B`) — Dual plasmoid merger, NBI injectors & direct energy conversion*
+
 An interactive WebGL (**Three.js**) nuclear fusion simulator that visualizes four fusion reactor architectures in 3D alongside real-time 0D plasma physics: **Tokamak**, **Stellarator**, **NIF Inertial Confinement (ICF)**, and **Aneutronic FRC**. Switch between modules, tweak plasma parameters with sliders, and watch telemetry (Q, power balance, stability limits) update live. Fully bilingual (**English / Indonesian**), with a neutral **Graphite Pro** HUD that is responsive on desktop and mobile.
 
 🔗 **Live Demo:** https://kenzohikari.github.io/3d-nuclear-fusion-simulator/
