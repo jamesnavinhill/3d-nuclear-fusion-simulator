@@ -17,7 +17,7 @@
 ![NIF ICF](assets/nif_icf.png)
 *NIF Laser ICF (`N221204`, `Hybrid-E`, `IFE DPSSL`) — Hohlraum, kapsul & kaskade energi 5 tahap*
 
-![FRC Aneutronic](assets/aneutronic.png)
+![FRC Aneutronic](assets/dhe.png)
 *FRC Aneutronic (`D-³He`, `p-¹¹B`) — Penggabungan dua plasmoid, injektor NBI & konversi energi langsung*
 
 Simulator WebGL (**Three.js**) interaktif yang memvisualisasikan empat arsitektur reaktor fusi dalam 3D beserta fisika plasma 0D real-time: **Tokamak**, **Stellarator**, **NIF Inertial Confinement (ICF)**, dan **FRC Aneutronik**. Pindah antar modul, ubah parameter plasma lewat slider, dan lihat telemetri (Q, neraca daya, batas stabilitas) berubah langsung. Dwibahasa penuh (**Indonesia / Inggris**), dengan HUD netral **Graphite Pro** yang responsif di desktop dan mobile.
@@ -72,7 +72,7 @@ Simulator WebGL (**Three.js**) interaktif yang memvisualisasikan empat arsitektu
 
 ## 💻 Menjalankan Secara Lokal
 
-Proyek ini adalah **satu file HTML** (`index_fusion.html`) tanpa langkah build. Karena memakai `<script type="module">` dengan import map, jalankan lewat server HTTP lokal, bukan dibuka langsung via `file://`:
+Proyek ini adalah **satu file HTML** (`index.html`) tanpa langkah build. Karena memakai `<script type="module">` dengan import map, jalankan lewat server HTTP lokal, bukan dibuka langsung via `file://`:
 
 1. **Clone repositori:**
    ```bash
@@ -88,7 +88,7 @@ Proyek ini adalah **satu file HTML** (`index_fusion.html`) tanpa langkah build. 
    npx serve -p 8080
    ```
 3. **Buka di browser:**
-   Kunjungi `http://localhost:8080/index_fusion.html` di browser modern yang mendukung **WebGL2** (Chrome, Edge, Brave, Firefox, Safari).
+   Kunjungi `http://localhost:8080/` di browser modern yang mendukung **WebGL2** (Chrome, Edge, Brave, Firefox, Safari).
 
 > [!NOTE]
 > Koneksi internet dibutuhkan saat pertama kali memuat untuk mengambil **Three.js** (`esm.sh`) dan **Tailwind CSS** dari CDN.

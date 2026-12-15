@@ -17,7 +17,7 @@
 ![NIF ICF](assets/nif_icf.png)
 *NIF Laser ICF (`N221204`, `Hybrid-E`, `IFE DPSSL`) — Hohlraum, capsule & 5-stage energy cascade*
 
-![FRC Aneutronic](assets/aneutronic.png)
+![FRC Aneutronic](assets/dhe.png)
 *FRC Aneutronic (`D-³He`, `p-¹¹B`) — Dual plasmoid merger, NBI injectors & direct energy conversion*
 
 An interactive WebGL (**Three.js**) nuclear fusion simulator that visualizes four fusion reactor architectures in 3D alongside real-time 0D plasma physics: **Tokamak**, **Stellarator**, **NIF Inertial Confinement (ICF)**, and **Aneutronic FRC**. Switch between modules, tweak plasma parameters with sliders, and watch telemetry (Q, power balance, stability limits) update live. Fully bilingual (**English / Indonesian**), with a neutral **Graphite Pro** HUD that is responsive on desktop and mobile.
@@ -72,7 +72,7 @@ An interactive WebGL (**Three.js**) nuclear fusion simulator that visualizes fou
 
 ## 💻 Running Locally
 
-The project is a **single HTML file** (`index_fusion.html`) with no build step. Because it uses `<script type="module">` with an import map, serve it over a local HTTP server instead of opening it via `file://`:
+The project is a **single HTML file** (`index.html`) with no build step. Because it uses `<script type="module">` with an import map, serve it over a local HTTP server instead of opening it via `file://`:
 
 1. **Clone the repository:**
    ```bash
@@ -88,7 +88,7 @@ The project is a **single HTML file** (`index_fusion.html`) with no build step. 
    npx serve -p 8080
    ```
 3. **Open in browser:**
-   Visit `http://localhost:8080/index_fusion.html` in a modern browser with **WebGL2** support (Chrome, Edge, Brave, Firefox, Safari).
+   Visit `http://localhost:8080/` in a modern browser with **WebGL2** support (Chrome, Edge, Brave, Firefox, Safari).
 
 > [!NOTE]
 > An internet connection is required on first load to fetch **Three.js** (`esm.sh`) and **Tailwind CSS** from their CDNs.
