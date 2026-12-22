@@ -22,7 +22,7 @@
 
 An interactive WebGL (**Three.js**) nuclear fusion simulator that visualizes four fusion reactor architectures in 3D alongside real-time 0D plasma physics: **Tokamak**, **Stellarator**, **NIF Inertial Confinement (ICF)**, and **Aneutronic FRC**. Switch between modules, tweak plasma parameters with sliders, and watch telemetry (Q, power balance, stability limits) update live. Fully bilingual (**English / Indonesian**), with a neutral **Graphite Pro** HUD that is responsive on desktop and mobile.
 
-🔗 **Live Demo:** https://kenzohikari.github.io/3d-nuclear-fusion-simulator/
+🔗 **Live Demo:** https://3d-nuclear-fusion-simulator.vercel.app/
 
 > [!TIP]
 > Press **`1`–`4`** to switch reactors, **`C`** for the 240° cutaway, **`Z`** for 3D Focus mode (hide the HUD), and **`?`** to open the shortcuts guide.
