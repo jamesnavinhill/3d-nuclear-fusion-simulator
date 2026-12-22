@@ -22,7 +22,7 @@
 
 Simulator WebGL (**Three.js**) interaktif yang memvisualisasikan empat arsitektur reaktor fusi dalam 3D beserta fisika plasma 0D real-time: **Tokamak**, **Stellarator**, **NIF Inertial Confinement (ICF)**, dan **FRC Aneutronik**. Pindah antar modul, ubah parameter plasma lewat slider, dan lihat telemetri (Q, neraca daya, batas stabilitas) berubah langsung. Dwibahasa penuh (**Indonesia / Inggris**), dengan HUD netral **Graphite Pro** yang responsif di desktop dan mobile.
 
-🔗 **Demo Langsung:** https://kenzohikari.github.io/3d-nuclear-fusion-simulator/
+🔗 **Demo Langsung:** https://3d-nuclear-fusion-simulator.vercel.app/
 
 > [!TIP]
 > Tekan **`1`–`4`** untuk berpindah reaktor, **`C`** untuk potongan cutaway 240°, **`Z`** untuk mode Fokus 3D (sembunyikan HUD), dan **`?`** untuk membuka panduan pintasan.
